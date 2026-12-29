@@ -1,12 +1,20 @@
 <h1 align="center">클린 디맥냥이</h1>
 
 <p align="center">
+  <b>한국어</b>
+  &nbsp;·&nbsp; <a href="README.en.md">English</a>
+  &nbsp;·&nbsp; <a href="README.ja.md">日本語</a>
+  &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a>
+  &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a>
+</p>
+
+<p align="center">
   <b>DJMAX RESPECT V 곡이 끝나면 몇 ms 빨리/늦게 쳤는지,<br>어디서 왜 틀렸는지 알려주는 프로그램</b><br>
   치는 동안에는 인디케이터도 FAST/SLOW도 보여 주지 않아요.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.9.1-ffd166" alt="version 0.9.1">
+  <img src="https://img.shields.io/badge/version-0.9.2-ffd166" alt="version 0.9.2">
   <img src="https://img.shields.io/badge/Windows-10_·_11-3ab7ff" alt="Windows 10 · 11">
   <img src="https://img.shields.io/badge/buttons-4B_·_5B_·_6B_·_8B-6fcf7f" alt="buttons 4B · 5B · 6B · 8B">
   <img src="https://img.shields.io/badge/language-KO_·_EN_·_JA_·_ZH-b388ff" alt="language KO · EN · JA · ZH">
@@ -26,6 +34,14 @@
 <p align="center">
   <img src="images/graph.png" width="720" alt="그래프: 곡 흐름, 패턴 분류, 밀도">
 </p>
+
+<details>
+<summary><b>한 장으로 보기</b></summary>
+<br>
+
+<img src="images/overview.png" width="100%" alt="클린 디맥냥이 기능 한 장 요약">
+
+</details>
 
 | 이럴 때 | 디맥냥이가 해 주는 것 |
 |---|---|
@@ -405,6 +421,10 @@
 </details>
 
 ## 업데이트 내역
+
+### v0.9.2
+- **번역**: 다른 언어로 쓸 때 긴 설명이 반만 번역되고 한국어가 남던 것을 고쳤어요. 잘리던 영어 이름과 틀린 중국어 번체 이름도 고쳤어요.
+- **외국어 설명서**: 깃허브의 설명을 English · 日本語 · 简体中文 · 繁體中文로도 볼 수 있어요. 맨 위에서 골라요.
 
 ### v0.9.1
 - **원문 보기**: 다른 언어로 쓸 때 오답노트의 **[원문 보기]** 를 누르면 번역하기 전 한국어 글이 나와요. 번역이 이상할 때 견주어 볼 수 있어요.
