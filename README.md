@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.9.0-ffd166" alt="version 0.9.0">
+  <img src="https://img.shields.io/badge/version-0.9.1-ffd166" alt="version 0.9.1">
   <img src="https://img.shields.io/badge/Windows-10_·_11-3ab7ff" alt="Windows 10 · 11">
   <img src="https://img.shields.io/badge/buttons-4B_·_5B_·_6B_·_8B-6fcf7f" alt="buttons 4B · 5B · 6B · 8B">
   <img src="https://img.shields.io/badge/language-KO_·_EN_·_JA_·_ZH-b388ff" alt="language KO · EN · JA · ZH">
@@ -36,7 +36,7 @@
 
 > 비공식 팬 메이드 도구예요. NEOWIZ / DJMAX 공식과 관련이 없어요.
 >
-> 다른 판도 있어요. 인디케이터를 게임 위에 띄우는 **[디맥냥이](https://github.com/rne123/DmJudge)**, OBS 화면에만 내보내는 **[안전 디맥냥이 (OBS판)](https://github.com/rne123/DmJudge-OBS)**. 곡이 끝난 뒤의 기능은 셋 다 같아요.
+> 다른 판도 있어요. 인디케이터를 게임 위에 띄우는 **[디맥냥이](https://github.com/rne123/DmJudge)**, OBS 화면에만 내보내는 **[OBS-디맥냥이](https://github.com/rne123/DmJudge-OBS)**. 곡이 끝난 뒤의 기능은 셋 다 같아요.
 
 ---
 
@@ -289,7 +289,7 @@
 - **게임 창이 맨 앞일 때만 키 기록**
 - **진단용 화면 저장** (기본 꺼짐): 노트 인식 문제를 제보할 때만 켜요. 켜면 문제가 된 순간의 화면을 `dumps` 폴더에 저장해요 (한 번에 최대 40개, 개당 약 8MB).
 - **화면 색**: 다크 골드(기본) · 라이트 · 핑크 등 아홉 가지 중에 골라요. 누르면 바로 바뀌어요.
-- **Language**: 한국어 · English · 日本語 · 简体中文 · 繁體中文 중에 골라요. 번역은 100% AI가 해서 틀린 곳이 있을 수 있어요. 오답노트 본문도 고른 언어로 나와요.
+- **Language**: 한국어 · English · 日本語 · 简体中文 · 繁體中文 중에 골라요. 번역은 100% AI가 해서 틀린 곳이 있을 수 있어요. 오답노트 본문도 고른 언어로 나오고, 오답노트의 [원문 보기]로 번역하기 전 한국어 글을 볼 수 있어요.
 - **노트 색**: 리플레이와 튜토리얼 키 그림의 사이드 트랙 · 트리거 · 노트 색을 색판이나 RGB 숫자로 정해요.
 
 더 자세한 설명은 **[MANUAL.txt](MANUAL.txt)** 에 있어요.
@@ -405,6 +405,10 @@
 </details>
 
 ## 업데이트 내역
+
+### v0.9.1
+- **원문 보기**: 다른 언어로 쓸 때 오답노트의 **[원문 보기]** 를 누르면 번역하기 전 한국어 글이 나와요. 번역이 이상할 때 견주어 볼 수 있어요.
+- **번역**: 오답노트의 [숫자까지 자세히 보기]에서 한국어로 남아 있던 줄을 고쳤어요.
 
 ### v0.9.0
 - **첫 버전**: 디맥냥이에서 인디케이터와 OBS 인디케이터를 뺀 판이에요. 치는 동안에는 아무것도 보여 주지 않고, 곡이 끝나면 그래프 · 오답노트 · 리플레이 · 추천 판정 타이밍이 나와요.
