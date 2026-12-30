@@ -55,7 +55,7 @@
 1. <b>[⬇️ Download](https://github.com/rne123/DmJudge-Pure/archive/refs/heads/main.zip)</b> (about 3 MB) and unzip it.
 2. Double-click <b>`INSTALL.bat`</b>. It takes 5-10 minutes the first time. After that, use <b>`DmJudge Pure`</b> on the desktop.
    - If Windows shows a blue "Windows protected your PC" box, click <b>More info → Run anyway</b>.
-   - The setup window is in Korean, but it runs by itself. When it stops at the end, press Enter to start DmJudge.
+   - The setup runs by itself, in English unless your Windows is in Korean. When it stops at the end, press Enter to start DmJudge.
 3. Switch the language (see below).
 4. Run DJMAX in <b>Borderless Windowed</b> mode, press <b>[Tutorial]</b> and follow the steps.
 
@@ -76,7 +76,7 @@
 
 ### Switch to English
 
-DmJudge always starts in Korean.
+The portable version starts in Korean. The installed version starts in your Windows language (English if it is not one of the five).
 
 1. Click the gear icon <b>[설정]</b> (Settings) in the left menu.
 2. Click <b>[Language]</b> at the top and choose <b>English</b>. It changes right away.
@@ -121,7 +121,7 @@ If you change your note skin or gear position, do the "play one song" step again
 - <b>[Mistake review]</b>: opens after a song and explains where you lost points, which patterns you miss often, your habits across songs, and how to fix them. The <b>[Original]</b> button shows the text before translation.
 - <b>[Graphs]</b>: error distribution, song flow, density and patterns.
 - <b>[Replay]</b>: your key presses over the chart, with loops and 25-200% speed.
-- <b>Records</b>: turn on <b>[Save automatically]</b> to keep the result screenshot and data of every song on your PC.
+- <b>Records</b>: with <b>[Save automatically]</b> (on by default), the result screenshot and data of every song stay on your PC.
 - Nine color themes.
 
 <table>
@@ -247,11 +247,11 @@ Statistics, graphs and the mistake review are calculated <b>only after the song<
 <img src="images/en/record_tab.png" width="640" alt="Review and records page">
 
 - <b>[Save CSV]</b> saves what you have played so far, and <b>[Load record]</b> opens it again with its graphs, recommended timing and mistake review.
-- With <b>[Save automatically]</b> on, each song's result screenshot and record go into the `기록` (records) folder, named by <b>song and accuracy</b>. 99.68% becomes `Garakuta_4B_SC_9968_20261229`. Hard judgement is `9968HJ` and Max is `9968MJ`.
+- With <b>[Save automatically]</b> on (the default), each song's result screenshot and record go into the `기록` (records) folder, named by <b>song and accuracy</b>. 99.68% becomes `Garakuta_4B_SC_9968_20261229`. Hard judgement is `9968HJ` and Max is `9968MJ`.
 - The song title is read with the text recognition built into Windows. If it isn't certain, the file name starts with `확인필요_` (needs checking). Nothing is sent online. Song list: [V-ARCHIVE](https://v-archive.net) OPEN API.
 - Songs you restart (F5) or quit are not saved. If you finish a song but the result can't be read, it is kept without a title.
 - <b>[Delete played songs]</b> moves the chosen songs to the Recycle Bin and removes them from the statistics and sync recommendations. If you delete the files yourself, they stay in the statistics.
-- When a new song pack comes out, press <b>[Update song list]</b> once.
+- When a new song pack comes out, a red dot appears on <b>[Update song list]</b>. Press it once.
 
 </details>
 
@@ -311,7 +311,7 @@ The status line, button modes and notices at the top are always visible. Switch 
 ## Is it safe?
 
 - <b>It doesn't touch the game.</b> It does not read game memory or change game files. It only uses screen capture and key input.
-- <b>It doesn't send your data.</b> Key input, screen images and records stay on your PC. It goes online only for setup, updates, <b>[Update song list]</b>, and when you send a message yourself in <b>[Feedback]</b>.
+- <b>It doesn't send your data.</b> Key input, screen images and records stay on your PC. It goes online only for setup, updates, checking the song list (<b>[Update song list]</b>), and when you send a message yourself in <b>[Feedback]</b>.
 - <b>It records game keys only</b>, and only while the game or DmJudge is the active window.
 - <b>All source code is public.</b> There is no exe. The code here runs as is with official Python.
 
@@ -325,7 +325,7 @@ The status line, button modes and notices at the top are always visible. Switch 
 <br>
 
 - It uses only two things: <b>screen capture</b>, the same way recording programs do, and <b>key input</b>, meaning which key was pressed and when.
-- It goes online only <b>during setup</b> (Python and components), <b>to check for and download new versions</b>, <b>when you press</b> <b>[Update song list]</b>, and <b>when you send a message</b> in <b>[Feedback]</b>. It only downloads files from this GitHub repository and V-ARCHIVE. Your records and settings are not sent. Feedback sends only what you typed and the DmJudge version (through Google Forms), plus an image if you add one (to a Google Drive folder only the developer can see) (`dmjudge/feedback.py`).
+- It goes online only <b>during setup</b> (Python and components), <b>to check for and download new versions</b>, <b>to check and update the song list</b> (<b>[Update song list]</b>), and <b>when you send a message</b> in <b>[Feedback]</b>. It only downloads files from this GitHub repository and V-ARCHIVE. Your records and settings are not sent. Feedback sends only what you typed and the DmJudge version (through Google Forms), plus an image if you add one (to a Google Drive folder only the developer can see) (`dmjudge/feedback.py`).
 - It checks for new versions at startup and every 5 minutes, never while you play. You can turn this off with <b>[Tell me about new versions]</b> (`dmjudge/update.py`).
 - Windows hands all key input to the program for a moment. Input is dropped right away if the game is not in front (`dmjudge/keys_win.py`), and keys that are not game keys are dropped too (`on_key` in `dmjudge/session.py`). Chat and passwords are not recorded. F5 and Esc are remembered briefly only to notice a restart.
 - To know whether the game is in front, it only checks that the window <b>title</b> is exactly `DJMAX RESPECT V`. It never opens or touches the game process.
